@@ -1,10 +1,14 @@
-
 <?php
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\OperationalController;
+
+// Halaman Utama
+Route::get('/', function () {
+    return redirect()->route('login');
+});
 
 // QR traceability publik
 Route::get('/q/{batch_code}',
